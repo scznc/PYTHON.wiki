@@ -18,4 +18,4 @@
 ### 5.we got the output as the below screenshot
 ![output](https://github.com/scznc/PYTHON/blob/master/ICP%204/documentation/output%20of%20icp%204.3.png)
 
-## Conclusion: The correlation of sex and the survived is very useful in this use case as this feature helps in finding how many are survived based on their sex easily using a single command from a large data.
+## Conclusion: The correlation of sex and the survived is very useful in this use case as this feature helps in finding how many are survived based on their sex easily using a single command from a large data. And we got the output that more females survived than the males in this use case.
